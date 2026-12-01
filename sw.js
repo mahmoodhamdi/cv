@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mahmoud-cv-fdc181df';
+const CACHE_NAME = 'mahmoud-cv-8e0506de';
 const ASSETS = [
   './',
   './404.html',
